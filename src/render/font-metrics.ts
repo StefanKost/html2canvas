@@ -38,6 +38,8 @@ export class FontMetrics {
         img.style.margin = '0';
         img.style.padding = '0';
         img.style.verticalAlign = 'baseline';
+        // Host CSS resets (e.g. Tailwind preflight) would put the probe on its own line
+        img.style.setProperty('display', 'inline', 'important');
 
         span.style.fontFamily = fontFamily;
         span.style.fontSize = fontSize;
